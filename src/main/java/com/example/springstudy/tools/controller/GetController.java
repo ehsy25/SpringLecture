@@ -83,4 +83,15 @@ public class GetController {
         results.add(product);
         return results;
     }
+
+    /*path variable 과 query parameter의 차이점
+    * 둘 다 url에 들어 있는 값을 사용하지만 두 방식에는 차이가 있다
+    * Path variable
+    * 1. URL: /products/5
+    * 2. 사용 용도: 요청을 보낸 객체가 어떤 객체인지 확인함 (id번호를 확인해서 어떤 유저인지 확인)
+    * Query Parameter
+    * 1. URL: /products?id=5 (id값이 5번인 물건을 보여줘)
+    * 2. 사용 용도: 필터링/수정 요청*/
+
+
 }
